@@ -1,0 +1,1 @@
+Save screenshots of actual PostgreSQL query outputs in this folder after running the scripts.
